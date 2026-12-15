@@ -43,6 +43,12 @@ html {font-size: 21px !important;}
 .stButton > button:hover {border-color:#E8772E; color:#E8772E;}
 .stTabs [data-baseweb="tab"] {font-size: 22px !important; font-weight: 700; padding: 12px 18px;}
 .help {background:#FFF1E3; border-radius:14px; padding:14px 18px; margin-top:14px;}
+.stButton, .stButton > button {width:100% !important;}
+.stButton > button {justify-content:flex-start; text-align:left; padding-left:22px;}
+.hero h1 {font-size: clamp(30px, 8vw, 42px) !important; white-space: nowrap;}
+[data-testid="stToolbar"], #MainMenu, [data-testid="stHeaderActionElements"], .stDeployButton {display:none !important;}
+h1 a, h2 a, h3 a, h4 a {display:none !important;}
+@media (max-width: 640px) {.hero {padding: 22px 20px;} .stTabs [data-baseweb="tab"] {padding: 10px 10px;}}
 footer {visibility:hidden;}
 </style>""", unsafe_allow_html=True)
 
@@ -83,11 +89,11 @@ st.markdown('<div class="hero"><h1>🛟 One Step Tech</h1>'
 if "pick" not in st.session_state:
     st.session_state.pick = None
 
-tab1, tab2, tab3 = st.tabs(["🏠 Pick a problem", "💬 Ask a question", "🚨 Is this a scam?"])
+tab1, tab2, tab3 = st.tabs(["🏠 Problems", "💬 Ask", "🚨 Scam?"])
 
 with tab1:
     if st.session_state.pick:
-        if st.button("⬅️  Back to all problems"):
+        if st.button("⬅️  Back to all problems", use_container_width=True):
             st.session_state.pick = None
             st.rerun()
         show_guide(BY_ID[st.session_state.pick], "p")
@@ -96,7 +102,7 @@ with tab1:
         cols = st.columns(2)
         for n, g in enumerate(GUIDES):
             with cols[n % 2]:
-                if st.button(f'{ICONS.get(g["id"],"📘")}  {SHORT.get(g["id"], g["title"])}', key="b_" + g["id"]):
+                if st.button(f'{ICONS.get(g["id"],"📘")}  {SHORT.get(g["id"], g["title"])}', key="b_" + g["id"], use_container_width=True):
                     st.session_state.pick = g["id"]
                     st.rerun()
 
@@ -116,7 +122,7 @@ with tab3:
     st.markdown("### Paste the message, email, or describe the pop-up")
     msg = st.text_area("Message", height=160, label_visibility="collapsed",
                        placeholder="Example: Your package is on hold. Pay $1.99 at this link...")
-    if st.button("🔍  Check it for me") and msg:
+    if st.button("🔍  Check it for me", use_container_width=True) and msg:
         level, hits = check(msg)
         (st.error if "HIGH" in level else st.warning if "CAUTION" in level else st.success)(level)
         for h in hits:
