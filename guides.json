@@ -1,0 +1,172 @@
+[
+  {
+    "id": "phone-settings",
+    "title": "5 Phone Settings You Should Change Right Now",
+    "keywords": [
+      "settings",
+      "phone settings",
+      "privacy",
+      "battery",
+      "change",
+      "setup",
+      "set up phone"
+    ],
+    "steps": [
+      "Turn on automatic updates (Settings > General > Software Update on iPhone, or Settings > System > Software update on Android).",
+      "Set a 6-digit passcode and turn on Face ID or fingerprint.",
+      "Turn on Find My iPhone or Find My Device so you can locate a lost phone.",
+      "Silence unknown callers to cut down on scam calls.",
+      "Make the text bigger: Settings > Display > Text Size."
+    ],
+    "video": "https://www.youtube.com/watch?v=BAR9NcbZoyI"
+  },
+  {
+    "id": "forgot-passcode",
+    "title": "Forgot Your Phone Passcode? Getting Back In",
+    "keywords": [
+      "passcode",
+      "forgot passcode",
+      "phone locked",
+      "pin",
+      "unlock",
+      "locked phone",
+      "disabled"
+    ],
+    "steps": [
+      "Do not keep guessing. Too many wrong tries locks the phone longer.",
+      "iPhone: on the lock screen tap 'Forgot Passcode?' and sign in with your Apple ID password. Android: use 'Forgot PIN' or Google's Find My Device.",
+      "If that doesn't work, the phone may need to be reset. Your photos are safe only if they were backed up.",
+      "After you get back in, write your new passcode somewhere safe at home."
+    ],
+    "video": "https://www.youtube.com/watch?v=JzF30Zzqx54"
+  },
+  {
+    "id": "google-recovery",
+    "title": "Signed Out Of Your Google Account? How To Get Back In",
+    "keywords": [
+      "google",
+      "gmail",
+      "forgot password",
+      "recover",
+      "recovery",
+      "signed out",
+      "google account"
+    ],
+    "steps": [
+      "Go to accounts.google.com/signin/recovery.",
+      "Type your Gmail address and tap Next.",
+      "Answer the questions. Use a device and place where you usually sign in.",
+      "Google sends a code to your recovery phone or email. Type it in.",
+      "Make a new password you have not used before."
+    ],
+    "video": "https://www.youtube.com/watch?v=UK9xbjzjI0U"
+  },
+  {
+    "id": "two-step",
+    "title": "How To Set Up Two Step Verification",
+    "keywords": [
+      "two-step",
+      "2-step",
+      "two step",
+      "two factor",
+      "2fa",
+      "mfa",
+      "verification",
+      "protect account"
+    ],
+    "steps": [
+      "Open myaccount.google.com and sign in.",
+      "Tap Security.",
+      "Tap 2-Step Verification, then Get started.",
+      "Add your phone number and choose text message.",
+      "Type the code you get, then tap Turn on."
+    ],
+    "video": "https://www.youtube.com/watch?v=0HcUcPZRRiY"
+  },
+  {
+    "id": "locked-out",
+    "title": "Locked Out Of Your Account? Do This First",
+    "keywords": [
+      "locked out",
+      "locked",
+      "can't log in",
+      "cant log in",
+      "login",
+      "log in",
+      "account locked",
+      "hacked"
+    ],
+    "steps": [
+      "Stop and breathe. Don't click links in emails or texts that say they can fix it.",
+      "Go to the official website or app yourself and tap 'Forgot password'.",
+      "Check your email and phone for the reset code.",
+      "Once you're back in, change your password and turn on two-step verification.",
+      "If someone else changed your info, use the company's 'account hacked' help page."
+    ],
+    "video": "https://www.youtube.com/watch?v=iODsmYRgOSw"
+  },
+  {
+    "id": "slow-phone",
+    "title": "Try These 5 Fixes If Your Phone Is Slow",
+    "keywords": [
+      "slow",
+      "phone slow",
+      "laggy",
+      "freezing",
+      "speed up",
+      "storage",
+      "full"
+    ],
+    "steps": [
+      "Restart your phone. This fixes a lot.",
+      "Install the latest software update.",
+      "Free up storage: delete old videos and apps you don't use.",
+      "Close apps you aren't using.",
+      "Turn off Low Power Mode or battery saver if it's on."
+    ],
+    "video": "https://www.youtube.com/watch?v=i8R5g4tpcf0"
+  },
+  {
+    "id": "scam-text",
+    "title": "How To Spot A Scam Text: 5 Warning Signs",
+    "keywords": [
+      "scam",
+      "scam text",
+      "fake text",
+      "phishing",
+      "package",
+      "suspicious",
+      "text message"
+    ],
+    "steps": [
+      "Urgency: 'act now' or 'your account will be closed.'",
+      "Strange links, like bit.ly or misspelled company names.",
+      "Asking for codes, passwords, or payment.",
+      "Unexpected packages, prizes, or refunds.",
+      "When in doubt, don't tap. Go to the real website yourself, or paste the message in the 'Is this a scam?' tab."
+    ],
+    "video": "https://www.youtube.com/watch?v=knRvCewfGpQ"
+  },
+  {
+    "id": "chatgpt",
+    "title": "How To Use ChatGPT (Step By Step For Beginners)",
+    "keywords": [
+      "chatgpt",
+      "chat gpt",
+      "openai",
+      "artificial intelligence",
+      "ai chat",
+      "chatbot",
+      "ask ai"
+    ],
+    "steps": [
+      "Open your web browser and go to chatgpt.com, or download the official ChatGPT app from the App Store or Google Play (made by OpenAI).",
+      "Tap 'Sign up' and make a free account with your email, or tap 'Continue with Google'.",
+      "Tap the box at the bottom that says 'Ask anything'.",
+      "Type your question in plain words, like you're talking to a helpful friend. Then tap the arrow to send.",
+      "Read the answer. If it's confusing, type 'Explain that more simply' and send again.",
+      "Never type passwords, bank numbers, or your Social Security number into ChatGPT. Double-check health or money advice with a real person."
+    ],
+    "video": "https://www.youtube.com/watch?v=hrjpLQXCmgw"
+  }
+]
